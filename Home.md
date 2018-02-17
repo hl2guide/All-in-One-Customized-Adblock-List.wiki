@@ -7,7 +7,8 @@
 ![Screenshot](https://i.imgur.com/ZQHBGWt.png)
 4) Click the "Apply changes" button that appears at the top right
 
-Once added it'll auto update daily 💃 
+_Once added it'll auto update daily 💃 _
+
 # How do add this list manually to Adblock Plus?
 1) Open the Adblock Plus Options page:  
 ![Screenshot](https://i.imgur.com/2P4LQCx.png)
@@ -20,4 +21,4 @@ Once added it'll auto update daily 💃
 ![Screenshot](https://i.imgur.com/jtpEnX6.png)
 6) Click the "+  Add" button.
 
-Once added it'll auto update daily 💃 
+_Once added it'll auto update daily 💃 _
