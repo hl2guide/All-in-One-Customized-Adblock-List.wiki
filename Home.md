@@ -9,9 +9,9 @@
 
 Once added it'll auto update daily 💃 
 # How do add this list manually to Adblock Plus?
-1) Open the Adblock Plus Options page:
+1) Open the Adblock Plus Options page:  
 ![Screenshot](https://i.imgur.com/2P4LQCx.png)
-2) Click the "+  Add filter subscription" button:
+2) Click the "+  Add filter subscription" button:  
 ![Screenshot](https://i.imgur.com/OXzQ8tN.png)
 3) Drop down the select list:
 ![Screenshot](https://i.imgur.com/FDTdxFV.png)
