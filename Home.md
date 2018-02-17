@@ -1,5 +1,5 @@
 # How do I add this list manually to uBlock Origins?
-1) Open the uBlock Origins Dashboard:  
+1) Open the uBlock Origin Dashboard:  
 ![Screenshot](https://i.imgur.com/u7g71sU.png)
 2) Click the "3rd-party filters" tab:  
 ![Screenshot](https://i.imgur.com/ZbqNWFQ.png)
