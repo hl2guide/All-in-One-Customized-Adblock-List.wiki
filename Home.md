@@ -1,4 +1,4 @@
-# How do I add this list manually to uBlock Origins?
+# How do I add this list manually to uBlock Origin?
 1) Open the uBlock Origin Dashboard:  
 ![Screenshot](https://i.imgur.com/u7g71sU.png)
 2) Click the "3rd-party filters" tab:  
