@@ -2,6 +2,6 @@ Welcome to the All-in-One-Customized-Adblock-List wiki!
 
 Wiki sections:
 
-* [How to](https://github.com/hl2guide/All-in-One-Customized-Adblock-List/wiki/How-to)
+* [How to activate this adblock list](https://github.com/hl2guide/All-in-One-Customized-Adblock-List/wiki/How-to)
 * [Recommendations](https://github.com/hl2guide/All-in-One-Customized-Adblock-List/wiki/Recommendations)
 
