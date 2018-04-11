@@ -4,4 +4,13 @@ Using this list over just adding each included list manually has the following b
 * The adblocker just updates one file instead of multiple HTTP requests
 * The list is sorted alphabetically, being far more legible
 * Gets updated regularly (every 3 hours)
-* Simplicity; just add this list :D 
+* Simplicity; just add this one list 💃 
+
+# How are lists selected for this combined list?
+I personally test, select, include and then monitor all lists. (curated)
+
+# Is this list updated often?
+I actively update this list about every 3 hours generated locally.
+
+# Does this list have any system requirements?
+I'd recommend that you use this list on any device with a decent amount of RAM (memory). At least 2GB (OS considered) should be fine 🍡 
