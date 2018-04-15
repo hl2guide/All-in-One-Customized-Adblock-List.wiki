@@ -14,3 +14,6 @@ I actively update this list about every 3 hours generated locally.
 
 # Does this list have any system requirements?
 I'd recommend that you use this list on any device with a decent amount of RAM (memory). At least 2GB (OS considered) should be fine 🍡 
+
+# How much download does this list use per day?
+The download comes to about 60MB per day. If you're on a low download usage plan where this is an issue, please skip using this list.
