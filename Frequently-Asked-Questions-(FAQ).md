@@ -15,3 +15,6 @@ I'd recommend that you use this list on any device with a decent amount of RAM (
 
 # How much download does this list use per day?
 The download comes to about 60MB per day. If you're on a low download usage plan where this is an issue, please skip using this list.
+
+**Why does this list sometimes decrease the number of filter rules?**
+This occurs when a list creator fixes/cleans up their list, its normal and expected at times.
