@@ -1,20 +1,20 @@
 # Why should I use this adblock list?
 Using this list over just adding each included list manually has the following benefits:
 * The adblocker just updates one file instead of multiple HTTP requests
-* Gets updated regularly (every 3 hours)
+* Gets updated regularly (every 2 hours)
 * Simplicity; just add this one list 💃 
 
 # How are lists selected for this combined list?
 I personally test, select, include and then monitor all lists. (curated)
 
 # Is this list updated often?
-I actively update this list about every 3 hours generated locally.
+I actively update this list about every 2 hours generated locally.
 
 # Does this list have any system requirements?
 I'd recommend that you use this list on any device with a decent amount of RAM (memory). At least 2GB (OS considered) should be fine 🍡 
 
 # How much download does this list use per day?
-The download comes to about 60MB per day. If you're on a low download usage plan where this is an issue, please skip using this list.
+The download comes to about 90MB per day. If you're on a low download usage plan where this is an issue, please skip using this list.
 
 # Why does this list sometimes decrease the number of filter rules?
 This occurs when a list creator fixes/cleans up their list, its normal and expected at times.
