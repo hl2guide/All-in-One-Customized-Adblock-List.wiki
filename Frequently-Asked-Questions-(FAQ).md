@@ -18,3 +18,6 @@ The download comes to about 90MB per day. If you're on a low download usage plan
 
 # Why does this list sometimes decrease the number of filter rules?
 This occurs when a list creator fixes/cleans up their list, its normal and expected at times.
+
+# Why are old commits deleted after time?
+I do this to keep my local code-base small and optimised. Old commits just take up space.
