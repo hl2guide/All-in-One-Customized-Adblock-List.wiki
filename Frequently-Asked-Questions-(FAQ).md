@@ -7,7 +7,7 @@ Using this list over just adding each included list manually has the following b
 I personally test, select, include and then monitor all lists. (curated)
 
 ## Is this list updated often? ⌛️ 
-I manually update this list about day, I'm looking into scheduling this.
+I manually update this list daily, I'm looking into scheduling this.
 
 ## Does this list have any system requirements? 💻 
 I'd recommend that you use this list on any device with a decent amount of RAM (memory). At least 2GB (OS considered) should be fine
