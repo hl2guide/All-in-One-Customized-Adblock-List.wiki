@@ -2,6 +2,7 @@
 Using this list over just adding each included list manually has the following benefits:
 * The adblocker just updates one file instead of multiple HTTP requests
 * Simplicity; just add this one list
+* Duplicates filters are removed, the list is sorted and clean
 
 ## How are lists selected for this combined list? 🎉 
 I personally test, select, include and then monitor all lists. (curated)
