@@ -16,7 +16,7 @@ Click the images for the large view. Green stars show changes.
 
 [<img src="https://raw.githubusercontent.com/hl2guide/All-in-One-Customized-Adblock-List/master/Screenshots/vivaldi_settings.PNG" width=300>](https://raw.githubusercontent.com/hl2guide/All-in-One-Customized-Adblock-List/master/Screenshots/vivaldi_settings.PNG)
 
-I recommend that you don't use Google Chrome, Internet Explorer or the old version of Edge (metro) since they are old slow or have horrible privacy concerns.
+I recommend that you don't use Google Chrome, Internet Explorer or the old version of Edge (metro) since they are old, slow or have horrible privacy concerns.
 
 # Complimentary addons/extensions
 
