@@ -1,5 +1,7 @@
 # Privacy and Security Settings for Browsers
 
+Internet browsers have default settings that benefit that companies that create them, not you.
+
 Enabling strict mode in modern browsers is so worthwhile. Any website that no longer loads afterwards or doesn't allow login afterwards doesn't deserve you as a viewer.
 
 Click the images for the large view. Green stars show changes.
