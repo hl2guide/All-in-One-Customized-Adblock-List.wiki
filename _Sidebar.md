@@ -1,9 +1,11 @@
 **I recommend and personally use**
 
-uBlock Origin:  
-![ubo](https://i.imgur.com/0xqj4l4.png)  
+Nano Adblocker
 
-_Another alternative_
+_Other alternatives_
+
+uBlock Origin:  
+![ubo](https://i.imgur.com/0xqj4l4.png) 
 
 Adblock Plus ([https://adblockplus.org](https://adblockplus.org)):  
 ![adp](https://i.imgur.com/Y9U8JzG.png)
